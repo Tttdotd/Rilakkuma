@@ -70,14 +70,14 @@ const navItems = [
     </nav>
 
     <section id="top" class="grid gap-8 rounded-[2rem] border border-white/80 bg-white/80 p-7 shadow-soft backdrop-blur sm:p-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:p-12">
-      <div class="mx-auto max-w-2xl">
-        <h1 class="max-w-3xl text-4xl font-black leading-tight tracking-tight text-fresh-ink sm:text-5xl lg:text-6xl">
+      <div class="max-w-2xl text-center">
+        <h1 class="text-4xl font-black leading-tight tracking-tight text-fresh-ink sm:text-5xl lg:text-6xl">
           Hi, I'm{' '}
           <span class="text-fresh-orange">{profile.name}</span>
         </h1>
         <p class="mt-5 text-xl font-semibold text-fresh-orange sm:text-2xl">{profile.role}</p>
-        <p class="mt-5 max-w-2xl text-base leading-8 text-fresh-muted sm:text-lg">{profile.intro}</p>
-        <div class="mt-8 flex flex-wrap gap-3">
+        <p class="mt-5 text-base leading-8 text-fresh-muted sm:text-lg">{profile.intro}</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
           <a class="rounded-full bg-fresh-orange px-5 py-3 text-sm font-semibold text-white shadow-card transition hover:-translate-y-1 hover:shadow-soft" href={`mailto:${profile.email}`}>
             发送邮件
           </a>
