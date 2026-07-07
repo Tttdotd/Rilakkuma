@@ -21,7 +21,7 @@ export default {
         card: '0 16px 40px rgba(31, 41, 55, 0.06)',
       },
       fontFamily: {
-        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['LXGW WenKai', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
     },
   },

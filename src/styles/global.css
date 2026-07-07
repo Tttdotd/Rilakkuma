@@ -1,3 +1,5 @@
+@import 'lxgw-wenkai-webfont/style.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,6 +7,7 @@
 :root {
   color: #1f2937;
   background: #f8fbff;
+  font-family: 'LXGW WenKai', ui-sans-serif, system-ui, sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -27,4 +30,40 @@ body {
 ::selection {
   color: #1f2937;
   background: #86efac;
+}
+
+.learning-content {
+  color: #64748b;
+  line-height: 1.85;
+}
+
+.learning-content h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: #1f2937;
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.learning-content h2:first-child {
+  margin-top: 0;
+}
+
+.learning-content p {
+  margin-top: 1rem;
+}
+
+.learning-content a {
+  color: #f59e0b;
+  font-weight: 700;
+}
+
+.learning-content ul,
+.learning-content ol {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+
+.learning-content li + li {
+  margin-top: 0.5rem;
 }
