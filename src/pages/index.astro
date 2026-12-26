@@ -5,8 +5,7 @@ import SectionTitle from '../components/SectionTitle.astro';
 
 const profile = {
   name: 'Kangkang',
-  role: '世界探险家',
-  intro: '我并不了解我自己...',
+  intro: '世界上没有两片完全相同的树叶，世界上也没有两片完全不同的树叶。',
   location: 'China',
   email: 'rundong.zhang350@gmail.com',
   github: 'https://github.com/Tttdotd',
@@ -35,9 +34,16 @@ const experiences = [
 
 const projects = [
   {
-    name: '个人博客 MVP',
-    description: '使用 Astro 和 Tailwind CSS 搭建的清新风格在线简历主页，想以此实现自我经历的记录和管理',
-    tags: ['Astro', 'Tailwind', 'Resume'],
+    name: 'Rilakkuma',
+    url: 'https://github.com/Tttdotd/Rilakkuma',
+    description: '使用 Astro 和 Tailwind CSS 搭建的清新风格个人博客系统，用来记录学习过程与自我经历',
+    tags: ['Astro', 'Tailwind', 'Blog'],
+  },
+  {
+    name: 'Calculator',
+    url: 'https://github.com/Tttdotd/Calculator',
+    description: '使用 C 语言手写实现的简单计算器。',
+    tags: ['C', 'Calculator'],
   },
 ];
 
@@ -59,8 +65,7 @@ const navItems = [
           Hi, I'm{' '}
           <span class="text-fresh-orange">{profile.name}</span>
         </h1>
-        <p class="mt-5 text-xl font-semibold text-fresh-orange sm:text-2xl">{profile.role}</p>
-        <p class="mt-5 text-base leading-8 text-fresh-muted sm:text-lg">{profile.intro}</p>
+        <p class="mt-5 text-balance text-base leading-8 text-fresh-muted">{profile.intro}</p>
         <div class="mt-8 flex flex-wrap justify-center gap-3">
           <a class="rounded-full bg-fresh-orange px-5 py-3 text-sm font-semibold text-white shadow-card transition hover:-translate-y-1 hover:shadow-soft" href={`mailto:${profile.email}`}>
             发送邮件
@@ -137,15 +142,23 @@ const navItems = [
           <SectionTitle title="Projects" />
           <div class="mt-6 grid gap-4">
             {projects.map((project) => (
-              <div class="rounded-3xl border border-orange-100 bg-white p-5 transition hover:-translate-y-1 hover:shadow-card">
-                <h3 class="text-lg font-bold text-fresh-ink">{project.name}</h3>
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group block rounded-3xl border border-orange-100 bg-white p-5 transition hover:-translate-y-1 hover:border-orange-200 hover:shadow-card"
+              >
+                <div class="flex items-center justify-between gap-3">
+                  <h3 class="text-lg font-bold text-fresh-ink transition group-hover:text-fresh-orange">{project.name}</h3>
+                  <span class="text-sm font-semibold text-orange-700 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                </div>
                 <p class="mt-3 leading-7 text-fresh-muted">{project.description}</p>
                 <div class="mt-4 flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
                     <span class="rounded-full bg-fresh-cream px-3 py-1 text-xs font-semibold text-orange-700">{tag}</span>
                   ))}
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </article>
