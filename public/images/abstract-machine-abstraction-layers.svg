@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">一层又一层的抽象、封装与约定</title>
+  <desc id="desc">从底层的二进制与布尔代数，经过 ISA、OS，到上层应用程序的分层结构。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="shadow" x="-8%" y="-12%" width="116%" height="128%">
+      <feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#1F2937" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#64748B"/>
+    </marker>
+    <style>
+      text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
+      .title { font-size: 32px; font-weight: 800; fill: #1F2937; }
+      .subtitle { font-size: 17px; fill: #64748B; }
+      .layer-title { font-size: 20px; font-weight: 800; }
+      .interface-text { font-size: 14px; font-weight: 700; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="675" rx="32" fill="url(#bg)"/>
+  <circle cx="108" cy="100" r="88" fill="#86EFAC" opacity="0.22"/>
+  <circle cx="1090" cy="126" r="108" fill="#38BDF8" opacity="0.15"/>
+  <circle cx="1040" cy="600" r="72" fill="#F59E0B" opacity="0.08"/>
+
+  <text x="600" y="60" text-anchor="middle" class="title">一层又一层的抽象、封装与约定</text>
+  <text x="600" y="94" text-anchor="middle" class="subtitle">每一层都对下层能力进行组合封装，并向上层提供服务</text>
+
+  <!-- Left vertical label -->
+  <line x1="126" y1="484" x2="126" y2="132" stroke="#94A3B8" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="100" y="308" text-anchor="middle" font-size="16" font-weight="700" fill="#64748B" transform="rotate(-90 100 308)">不断抽象、封装、约定</text>
+
+  <!-- Top application layer -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="124" width="660" height="64" rx="20" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+  </g>
+  <text x="570" y="164" text-anchor="middle" class="layer-title" fill="#9A3412">应用程序 / 强大复杂的系统</text>
+
+  <!-- Interface 1 -->
+  <rect x="330" y="196" width="480" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="570" y="217" text-anchor="middle" class="interface-text">约定：ABI（程序之间）/ FS（应用与 OS）</text>
+
+  <!-- OS layer -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="234" width="660" height="64" rx="20" fill="#EFF6FF" stroke="#7DD3FC" stroke-width="2"/>
+  </g>
+  <text x="570" y="274" text-anchor="middle" class="layer-title" fill="#075985">OS · 硬件能力的抽象与封装</text>
+
+  <!-- Interface 2 -->
+  <rect x="330" y="306" width="480" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="570" y="327" text-anchor="middle" class="interface-text">约定：异常号（异常处理的中间层）</text>
+
+  <!-- ISA layer -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="344" width="660" height="64" rx="20" fill="#F0FDF4" stroke="#86EFAC" stroke-width="2"/>
+  </g>
+  <text x="570" y="384" text-anchor="middle" class="layer-title" fill="#166534">ISA · CPU 能力的抽象与封装</text>
+
+  <!-- Interface 3 -->
+  <rect x="330" y="416" width="480" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="570" y="437" text-anchor="middle" class="interface-text">约定：指令编码 / 接口规范</text>
+
+  <!-- Base layer -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="454" width="660" height="64" rx="20" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+  </g>
+  <text x="570" y="494" text-anchor="middle" class="layer-title" fill="#334155">底层：二进制表示 + 布尔代数 + 晶体管</text>
+
+  <!-- Legend -->
+  <g filter="url(#shadow)">
+    <rect x="938" y="124" width="214" height="394" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  </g>
+  <text x="1045" y="164" text-anchor="middle" font-size="18" font-weight="800" fill="#1F2937">三大工具</text>
+
+  <circle cx="972" cy="204" r="7" fill="#86EFAC"/>
+  <text x="990" y="209" font-size="15" font-weight="700" fill="#166534">抽象</text>
+  <text x="960" y="236" font-size="14" fill="#475569">抽取共有的、</text>
+  <text x="960" y="258" font-size="14" fill="#475569">本质的特征</text>
+
+  <circle cx="972" cy="302" r="7" fill="#7DD3FC"/>
+  <text x="990" y="307" font-size="15" font-weight="700" fill="#075985">封装</text>
+  <text x="960" y="334" font-size="14" fill="#475569">只关心能力，</text>
+  <text x="960" y="356" font-size="14" fill="#475569">把内部当作“黑盒”</text>
+
+  <circle cx="972" cy="400" r="7" fill="#FDBA74"/>
+  <text x="990" y="405" font-size="15" font-weight="700" fill="#9A3412">约定</text>
+  <text x="960" y="432" font-size="14" fill="#475569">作为中间层，</text>
+  <text x="960" y="454" font-size="14" fill="#475569">降低耦合、各自演进</text>
+
+  <!-- Bottom caption -->
+  <rect x="252" y="566" width="700" height="54" rx="27" fill="#1F2937"/>
+  <text x="602" y="600" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">对下层所提供的能力进行组合封装，并对其上层提供服务</text>
+</svg>
