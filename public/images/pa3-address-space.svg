@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1500" viewBox="0 0 1100 1500" role="img" aria-labelledby="title desc">
+  <title id="title">PA3 完成后的地址空间布局</title>
+  <desc id="desc">从 0x80000000 到 0x87FFFFFF 的虚拟地址空间布局，包括 Nanos-lite 的代码与数据段、栈、堆，以及 Navy 的各个段和堆。</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#1F2937"/>
+    </marker>
+    <style>
+      .addr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 28px; font-weight: 700; fill: #1F2937; }
+      .label { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; font-size: 27px; font-weight: 600; fill: #1F2937; }
+      .break { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; font-size: 27px; font-weight: 600; fill: #1F2937; }
+      .region { stroke: #334155; stroke-width: 2.5; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="1500" rx="32" fill="#FFFFFF"/>
+
+  <!-- Regions -->
+  <rect x="250" y="60" width="790" height="205" class="region" fill="#F8FAFC"/>
+  <rect x="250" y="265" width="790" height="211" class="region" fill="#FFF7ED"/>
+  <rect x="250" y="476" width="790" height="30" class="region" fill="#FFFFFF"/>
+  <rect x="250" y="506" width="790" height="73" class="region" fill="#FFEDD5"/>
+  <rect x="250" y="579" width="790" height="75" class="region" fill="#FFE4C4"/>
+  <rect x="250" y="654" width="790" height="231" class="region" fill="#EFF6FF"/>
+  <rect x="250" y="885" width="790" height="266" class="region" fill="#F0FDF4"/>
+  <rect x="250" y="1151" width="790" height="72" class="region" fill="#F8FAFC"/>
+  <rect x="250" y="1223" width="790" height="72" class="region" fill="#FFFFFF"/>
+  <rect x="250" y="1295" width="790" height="70" class="region" fill="#F8FAFC"/>
+  <rect x="250" y="1365" width="790" height="75" class="region" fill="#FFFFFF"/>
+
+  <!-- Left boundary labels -->
+  <text x="226" y="74" text-anchor="end" class="addr">0x87FFFFFF</text>
+  <text x="226" y="278" text-anchor="end" class="break">program break</text>
+  <text x="226" y="668" text-anchor="end" class="addr">0x83000000</text>
+  <text x="226" y="1454" text-anchor="end" class="addr">0x80000000</text>
+
+  <!-- Region labels -->
+  <g text-anchor="middle" class="label">
+    <text x="645" y="172">Free Area</text>
+    <text x="645" y="382">Navy Heap Area</text>
+    <text x="645" y="497">......</text>
+    <text x="645" y="552">Navy Segment 2</text>
+    <text x="645" y="627">Navy Segment 1</text>
+    <text x="645" y="780">Nanos-lite Heap Area</text>
+    <text x="645" y="1029">Nanos-lite Stack Area</text>
+    <text x="645" y="1197">Nanos-lite .bss</text>
+    <text x="645" y="1269">Nanos-lite .data</text>
+    <text x="645" y="1340">Nanos-lite .rodata</text>
+    <text x="645" y="1413">Nanos-lite .text</text>
+  </g>
+
+  <!-- Growth direction arrows -->
+  <line x1="965" y1="450" x2="965" y2="310" stroke="#1F2937" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="965" y1="850" x2="965" y2="700" stroke="#1F2937" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="965" y1="925" x2="965" y2="1130" stroke="#1F2937" stroke-width="4" marker-end="url(#arrow)"/>
+</svg>
