@@ -26,7 +26,7 @@
   <rect x="280" y="1112" width="780" height="538" class="region" fill="#FFF7ED"/>
 
   <!-- Left boundary labels -->
-  <text x="264" y="440" text-anchor="end" class="addr">0x87FFFFFF</text>
+  <text x="264" y="440" text-anchor="end" class="addr">0x88000000</text>
   <text x="264" y="1123" text-anchor="end" class="addr">0x80000000</text>
   <text x="264" y="1661" text-anchor="end" class="addr">0x40000000</text>
 
