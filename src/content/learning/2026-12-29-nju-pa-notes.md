@@ -8,7 +8,7 @@ summary: 记录我在做 NJU PA 实验过程中的一些理解。
 
 ![PA3 完成后的地址空间布局](/images/pa3-address-space.svg)
 
-## 思路整理
+## PA3+PA4 思路整理
 
 Operating System是用于“调度程序”的程序，同时也是管理硬件的程序。
 
