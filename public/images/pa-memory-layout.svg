@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1700" viewBox="0 0 1100 1700" role="img" aria-labelledby="title desc">
+  <title id="title">虚存机制下的内存布局</title>
+  <desc id="desc">从 0x40000000 到 0xFFFFFFFF 的地址空间布局：Navy 地址空间、Nanos-lite 的代码与数据段、栈、堆，以及 I/O 地址空间。</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#1F2937"/>
+    </marker>
+    <style>
+      .addr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 30px; font-weight: 700; fill: #1F2937; }
+      .label { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; font-size: 28px; font-weight: 600; fill: #1F2937; }
+      .region { stroke: #334155; stroke-width: 2.5; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="1700" rx="32" fill="#FFFFFF"/>
+
+  <!-- Regions -->
+  <rect x="280" y="50" width="780" height="379" class="region" fill="#F8FAFC"/>
+  <rect x="280" y="429" width="780" height="298" class="region" fill="#EFF6FF"/>
+  <rect x="280" y="727" width="780" height="210" class="region" fill="#F0FDF4"/>
+  <rect x="280" y="937" width="780" height="43" class="region" fill="#FFFFFF"/>
+  <rect x="280" y="980" width="780" height="43" class="region" fill="#F8FAFC"/>
+  <rect x="280" y="1023" width="780" height="43" class="region" fill="#FFFFFF"/>
+  <rect x="280" y="1066" width="780" height="46" class="region" fill="#F8FAFC"/>
+  <rect x="280" y="1112" width="780" height="538" class="region" fill="#FFF7ED"/>
+
+  <!-- Left boundary labels -->
+  <text x="264" y="440" text-anchor="end" class="addr">0x87FFFFFF</text>
+  <text x="264" y="1123" text-anchor="end" class="addr">0x80000000</text>
+  <text x="264" y="1661" text-anchor="end" class="addr">0x40000000</text>
+
+  <!-- Region labels -->
+  <g text-anchor="middle" class="label">
+    <text x="670" y="248">I/O Address Space</text>
+    <text x="670" y="587">Nanos-lite Heap Area</text>
+    <text x="670" y="841">Nanos-lite Stack Area</text>
+    <text x="670" y="966">Nanos-lite .bss</text>
+    <text x="670" y="1009">Nanos-lite .data</text>
+    <text x="670" y="1052">Nanos-lite .rodata</text>
+    <text x="670" y="1096">Nanos-lite .text</text>
+    <text x="670" y="1390">Navy Address Space</text>
+  </g>
+
+  <!-- Growth direction arrows -->
+  <line x1="1010" y1="701" x2="1010" y2="463" stroke="#1F2937" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="1010" y1="754" x2="1010" y2="918" stroke="#1F2937" stroke-width="4" marker-end="url(#arrow)"/>
+</svg>
